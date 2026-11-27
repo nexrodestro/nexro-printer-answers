@@ -9,13 +9,13 @@ characters, that the office printer would finally say back to everyone
 staring at it — the paper jams, the cryptic error codes, the thumps when
 it stops working.
 
-> Your 38-page document printed perfectly. It is in the tray. It has always been in the tray. You never looked.
+> Your document printed fine. It is in the tray. You never looked.
 
 ## Run it
 
 ```sh
 node main.ts
-# writes /output/entry.txt — 109 characters, inside the 1–240 gate
+# writes /output/entry.txt — 64 characters, inside the 1–240 gate
 ```
 
 ## Files

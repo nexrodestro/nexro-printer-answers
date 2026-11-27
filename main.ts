@@ -8,7 +8,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Your 38-page document printed perfectly. It is in the tray. It has always been in the tray. You never looked.";
+  "Your document printed fine. It is in the tray. You never looked.";
 
 // The gate allows 1 to 240 characters: refuse to write a line that
 // could not pass it, instead of shipping an invalid entry.
